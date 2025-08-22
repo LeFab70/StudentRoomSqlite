@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <!-- Conteneur pour les informations de l'étudiant -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Nom complet -->
+        <TextView
+            android:id="@+id/textViewName"
+            style="@style/student_info"
+            android:textStyle="bold"
+            android:text="Nom Prénom" />
+
+        <!-- Numéro de téléphone -->
+        <TextView
+            android:id="@+id/textViewPhone"
+            style="@style/student_info"
+            android:text="(000) 000-0000" />
+
+        <!-- Email (ajout optionnel mais recommandé) -->
+        <TextView
+            android:id="@+id/textViewEmail"
+            style="@style/student_info"
+            android:text="email@exemple.com"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Bouton de suppression -->
+    <ImageButton
+        android:id="@+id/buttonDelete"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@android:drawable/ic_menu_delete"
+        android:contentDescription="Supprimer l'étudiant"
+        android:background="?android:attr/selectableItemBackground"
+        android:layout_marginStart="8dp" />
+
+</LinearLayout>
